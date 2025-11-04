@@ -1,0 +1,40 @@
+{
+  "hero": {
+    "title": "Amazon FBA Prep Center in Romania",
+    "subtitle": "Your reliable European hub for Amazon FBA preparation, packaging, and fulfillment.",
+    "cta": "Get a Free Quote"
+  },
+  "why": {
+    "title": "Why Choose Helyot",
+    "items": [
+      "Strategic EU location — next to major Amazon FBA centers",
+      "Fast 24–48h processing times",
+      "Transparent pricing with no hidden fees",
+      "Compliant with Amazon packaging & labeling requirements"
+    ]
+  },
+  "services": {
+    "title": "Our Core Services",
+    "items": [
+      "Product inspection and quality check",
+      "Labeling, bundling and repackaging",
+      "Storage and inventory management",
+      "Shipment preparation for Amazon FBA",
+      "Custom fulfillment solutions"
+    ]
+  },
+  "cta": {
+    "title": "Ready to scale your Amazon business?",
+    "button": "Request a Quote"
+  },
+  "form": {
+    "title": "Get Your Free Quote",
+    "fields": {
+      "name": "Full Name",
+      "email": "Email",
+      "message": "Describe your needs"
+    },
+    "submit": "Send Request",
+    "success": "Your message has been sent successfully!"
+  }
+}
